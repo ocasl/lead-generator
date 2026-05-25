@@ -1,0 +1,10 @@
+{
+  "pushplus_token": "",
+  "collect_interval_hours": 6,
+  "target_city": "南昌",
+  "target_province": "江西省",
+  "min_score": 30,
+  "enable_58": true,
+  "enable_ccgp": true,
+  "enable_gsxt": false
+}
